@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://deshine-tax.cn/sitemap.xml
